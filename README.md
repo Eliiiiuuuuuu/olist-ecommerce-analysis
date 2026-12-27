@@ -73,19 +73,28 @@ Decisions worth noting:
 
 Every headline number in Power BI was checked against the SQL results (for example, total revenue R$16,008,872 and late rate 8.11% match in both).
 
-**Opening the report:** `powerbi/olist_dashboard.pbit` is a Power BI template. It contains the data model, DAX measures and report pages, but no data (the full .pbix is too large for GitHub). Download the CSVs from Kaggle, open the template in Power BI Desktop, and point it to your local files when prompted.
+**Opening the report:** `powerbi/olist_dashboard.pbix` opens directly in Power BI Desktop with the data included. `powerbi/olist_dashboard.pbit` is a lightweight template with the same model, measures and pages but no data; open it and point it to the CSVs in `data/` when prompted.
 
 ## Data
 
-[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle, licensed CC BY-NC-SA 4.0. The raw data is not included in this repository; download it from Kaggle to reproduce the analysis.
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle, licensed CC BY-NC-SA 4.0. The seven tables used in this project are included in `data/` as CSVs, redistributed under the same license with credit to Olist.
 
 ## Repository structure
 
 ```
 ├── README.md
+├── data/
+│   ├── customers.csv
+│   ├── order_items.csv
+│   ├── order_payments.csv
+│   ├── order_reviews.csv
+│   ├── orders.csv
+│   ├── product_category_name_translation.csv
+│   └── products.csv
 ├── sql/
 │   └── olist_analysis.sql
 ├── powerbi/
+│   ├── olist_dashboard.pbix
 │   └── olist_dashboard.pbit
 └── images/
     ├── dashboard_overview.png
